@@ -34,7 +34,7 @@
         "authors": ["BuzGibi"],
         "description": "+18 İlk Deneme.",
         "repositoryUrl": "https://github.com/LernenDeutsch/Cloudstream",
-        "tvTypes": ["TvSeries", "Movie", "Others","NFSW"],
+        "tvTypes": ["TvSeries", "Movie", "Others"],
         "language": "tr",
         "iconUrl": "https://raw.githubusercontent.com/LernenDeutsch/Cloudstream/main/18-plus-1.png"
     }
