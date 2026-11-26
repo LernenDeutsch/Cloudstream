@@ -24,5 +24,18 @@
         "tvTypes": ["TvSeries", "Movie"],
         "language": "tr",
         "iconUrl": "https://raw.githubusercontent.com/LernenDeutsch/Cloudstream/main/OIP.png"
+    },
+        {
+        "url": "https://raw.githubusercontent.com/LernenDeutsch/Cloudstream/main/MexxxkProvider.cs3",
+        "status": 1,
+        "version": 261101,
+        "name": "Mexxx",
+        "internalName": "MexxxProvider",
+        "authors": ["BuzGibi"],
+        "description": "+18 İlk Deneme.",
+        "repositoryUrl": "https://github.com/LernenDeutsch/Cloudstream",
+        "tvTypes": ["TvSeries", "Movie", "Others","NFSW"],
+        "language": "tr",
+        "iconUrl": "https://raw.githubusercontent.com/LernenDeutsch/Cloudstream/main/18-plus-1.png"
     }
 ]
